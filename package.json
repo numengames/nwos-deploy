@@ -31,7 +31,7 @@
     "@numengames/design-kit": "https://github.com/numengames/numinia-archive/releases/download/design-kit-v6.0.0/numengames-design-kit-6.0.0.tgz",
     "@tailwindcss/vite": "^4.3.5",
     "astro": "^7.4.13",
-    "octokit": "^5.0.5",
+    "octokit": "^5.0.7",
     "react": "^19.2.4",
     "react-dom": "^19.3.1",
     "tailwindcss": "^4.2.5",

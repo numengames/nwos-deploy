@@ -26,7 +26,7 @@
     "@astrojs/cloudflare": "^14.4.10",
     "@astrojs/react": "^7.1.9",
     "@astrojs/sitemap": "^3.7.7",
-    "@fontsource-variable/geist": "^5.3.0",
+    "@fontsource-variable/geist": "^5.3.1",
     "@fontsource-variable/geist-mono": "^5.3.1",
     "@numengames/design-kit": "https://github.com/numengames/numinia-archive/releases/download/design-kit-v6.0.0/numengames-design-kit-6.0.0.tgz",
     "@tailwindcss/vite": "^4.3.5",

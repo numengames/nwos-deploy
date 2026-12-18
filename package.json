@@ -22,7 +22,7 @@
     "design-tokens": "node scripts/design-tokens.mjs"
   },
   "dependencies": {
-    "@anthropic-ai/sdk": "^1.19.0",
+    "@anthropic-ai/sdk": "^1.20.0",
     "@astrojs/cloudflare": "^14.4.11",
     "@astrojs/react": "^7.1.10",
     "@astrojs/sitemap": "^3.7.7",
